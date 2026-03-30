@@ -3,9 +3,15 @@
   "private": true,
   "packageManager": "pnpm@10.6.5",
   "scripts": {
-    "dev": "corepack pnpm --filter @nyanya-mbisi/customer-web dev",
-    "build": "corepack pnpm --filter @nyanya-mbisi/customer-web build",
-    "test": "corepack pnpm --filter @nyanya-mbisi/customer-web test",
-    "typecheck": "corepack pnpm --filter @nyanya-mbisi/customer-web typecheck"
+    "dev:customer": "corepack pnpm --filter @nyanya-mbisi/customer-web dev",
+    "build:customer": "corepack pnpm --filter @nyanya-mbisi/customer-web build",
+    "test:customer": "corepack pnpm --filter @nyanya-mbisi/customer-web test",
+    "typecheck:customer": "corepack pnpm --filter @nyanya-mbisi/customer-web typecheck",
+    
+    "dev:vendor": "corepack pnpm --filter @nyanya-mbisi/vendor-web dev --port 3001",
+    "build:vendor": "corepack pnpm --filter @nyanya-mbisi/vendor-web build",
+    "test:vendor": "corepack pnpm --filter @nyanya-mbisi/vendor-web test",
+    
+    "dev:all": "pnpm run dev:customer & pnpm run dev:vendor"
   }
 }
